@@ -1,0 +1,6 @@
+{
+  "name": "Dayflow",
+  "description": "Production-ready Human Resource Management System (HRMS) featuring a 12-month Time Off Year Calendar with public holidays, quick-punch attendance tracking, leave management with smart conflict detection, dynamic payroll engine with instant payslips, and customizable background atmospheres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
