@@ -1275,7 +1275,9 @@ async function startServer() {
   // Vite middleware for development
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      // Middleware mode must not create a standalone HMR WebSocket server.
+      // The preview proxy does not forward that socket reliably.
+      server: { middlewareMode: true, hmr: false, watch: null },
       appType: 'spa',
     });
     app.use(vite.middlewares);
