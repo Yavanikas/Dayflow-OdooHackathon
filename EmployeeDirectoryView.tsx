@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { User, Role } from '../types';
-import { api } from '../lib/api';
+import { User, Role } from './types';
+import { api } from './api';
 import {
   Users,
   Search,

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { AttendanceRecord, User, AttendanceStatus } from '../types';
-import { api } from '../lib/api';
+import { AttendanceRecord, User, AttendanceStatus } from './types';
+import { api } from './api';
 import { QuickPunchWidget } from './QuickPunchWidget';
 import {
   Clock,

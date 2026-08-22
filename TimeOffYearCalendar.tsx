@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
-import { LeaveRequest, User, PublicHoliday } from '../types';
-import { OFFICIAL_PUBLIC_HOLIDAYS } from '../data/holidays';
+import { LeaveRequest, User, PublicHoliday } from './types';
+import { OFFICIAL_PUBLIC_HOLIDAYS } from './holidays';
 import {
   Calendar as CalendarIcon,
   ChevronLeft,

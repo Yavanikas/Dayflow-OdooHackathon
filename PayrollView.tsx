@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { PayrollRecord, User } from '../types';
-import { api } from '../lib/api';
-import { generatePayslipPDF } from '../lib/pdf';
+import { PayrollRecord, User } from './types';
+import { api } from './api';
+import { generatePayslipPDF } from './pdf';
 import {
   DollarSign,
   Download,

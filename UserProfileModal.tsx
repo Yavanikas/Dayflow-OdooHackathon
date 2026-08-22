@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { User } from '../types';
-import { api } from '../lib/api';
+import { User } from './types';
+import { api } from './api';
 import {
   User as UserIcon,
   Mail,

@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { api } from '../lib/api';
-import { User, Role } from '../types';
+import { api } from './api';
+import { User, Role } from './types';
 import {
   Building2,
   Lock,

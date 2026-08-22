@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { AuditLog, User } from '../types';
-import { api } from '../lib/api';
+import { AuditLog, User } from './types';
+import { api } from './api';
 import {
   ShieldAlert,
   Search,

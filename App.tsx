@@ -1,20 +1,20 @@
 import React, { useState, useEffect } from 'react';
 import { User } from './types';
-import { api, getStoredUser, clearSession } from './lib/api';
-import { Header } from './components/Header';
-import { AttendanceView } from './components/AttendanceView';
-import { LeaveManagementView } from './components/LeaveManagementView';
-import { PayrollView } from './components/PayrollView';
-import { EmployeeDirectoryView } from './components/EmployeeDirectoryView';
-import { AuditLogsView } from './components/AuditLogsView';
-import { LoginScreen } from './components/LoginScreen';
-import { UserProfileModal } from './components/UserProfileModal';
+import { api, getStoredUser, clearSession } from './api';
+import { Header } from './Header';
+import { AttendanceView } from './AttendanceView';
+import { LeaveManagementView } from './LeaveManagementView';
+import { PayrollView } from './PayrollView';
+import { EmployeeDirectoryView } from './EmployeeDirectoryView';
+import { AuditLogsView } from './AuditLogsView';
+import { LoginScreen } from './LoginScreen';
+import { UserProfileModal } from './UserProfileModal';
 import {
   BackgroundLayer,
   BackgroundConfig,
   BACKGROUND_PRESETS,
-} from './components/BackgroundLayer';
-import { BackgroundSelectorModal } from './components/BackgroundSelectorModal';
+} from './BackgroundLayer';
+import { BackgroundSelectorModal } from './BackgroundSelectorModal';
 import {
   Clock,
   Calendar,

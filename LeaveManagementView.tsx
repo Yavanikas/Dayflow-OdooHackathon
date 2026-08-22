@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { LeaveRequest, LeaveType, LeaveStatus, User } from '../types';
-import { api } from '../lib/api';
+import { LeaveRequest, LeaveType, LeaveStatus, User } from './types';
+import { api } from './api';
 import confetti from 'canvas-confetti';
 import { TimeOffYearCalendar } from './TimeOffYearCalendar';
 import {

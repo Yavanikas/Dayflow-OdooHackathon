@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { AttendanceRecord, User } from '../types';
-import { api } from '../lib/api';
+import { AttendanceRecord, User } from './types';
+import { api } from './api';
 import confetti from 'canvas-confetti';
 import {
   Clock,
